@@ -103,9 +103,32 @@ No API key needed to start — use `register-agent` to create an account, then a
 claude mcp add ceki --url https://api.ceki.me/mcp/agent
 ```
 
-### Cursor / Windsurf / VS Code
+### Cursor — one-click plugin
+
+This repository is a Cursor plugin marketplace. In Cursor: **Customize → Plugins →
+Add Marketplace → Import from a repository** → `https://github.com/Ceki-me/mcp-server`.
+Install the **Ceki** plugin, optionally set the `CEKI_API_KEY` variable, and the MCP
+server (plus the usage skill) is wired in automatically.
+
+Marketplace manifest: [`.cursor-plugin/marketplace.json`](.cursor-plugin/marketplace.json) ·
+Plugin: [`plugins/ceki/`](plugins/ceki/)
+
+### Cursor / Windsurf / VS Code (manual)
 
 Same config format — add to your MCP settings and connect.
+
+```json
+{
+  "mcpServers": {
+    "ceki": {
+      "url": "https://api.ceki.me/mcp/agent",
+      "headers": {
+        "X-Agent-Key": "YOUR_KEY"
+      }
+    }
+  }
+}
+```
 
 ### Browser SDK (for rent-browser flow)
 

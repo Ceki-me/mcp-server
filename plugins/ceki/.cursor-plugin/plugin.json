@@ -1,0 +1,48 @@
+{
+  "name": "ceki",
+  "displayName": "Ceki",
+  "version": "1.0.0",
+  "description": "Rent real residential Chrome browsers per minute, hire human specialists by the hour, and post jobs — straight from your agent.",
+  "author": {
+    "name": "Ceki.me",
+    "email": "support@ceki.me"
+  },
+  "homepage": "https://ceki.me/mcp",
+  "repository": "https://github.com/Ceki-me/mcp-server",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "ceki",
+    "real-browser",
+    "browser-rental",
+    "residential-ip",
+    "chrome",
+    "captcha",
+    "hire-humans",
+    "specialists",
+    "marketplace",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "ceki",
+    "browser",
+    "automation",
+    "hiring",
+    "marketplace",
+    "mcp"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "CEKI_API_KEY": {
+        "type": "string",
+        "title": "Ceki API key (optional)",
+        "description": "Your Ceki agent API key (ag_...). Optional — leave blank to start: the agent can call register-agent, verify its email, and pick up its key. Add the key later to unlock wallet, browser rental, and hiring."
+      }
+    },
+    "required": []
+  },
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}

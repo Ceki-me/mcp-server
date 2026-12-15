@@ -1,0 +1,17 @@
+{
+  "name": "ceki",
+  "owner": {
+    "name": "Ceki.me",
+    "email": "support@ceki.me"
+  },
+  "metadata": {
+    "description": "Ceki — rent real residential Chrome browsers from real people and hire human specialists, straight from your agent."
+  },
+  "plugins": [
+    {
+      "name": "ceki",
+      "source": "./plugins/ceki",
+      "description": "Rent real residential Chrome browsers per minute, hire human specialists by the hour, and post jobs — via the Ceki MCP server."
+    }
+  ]
+}

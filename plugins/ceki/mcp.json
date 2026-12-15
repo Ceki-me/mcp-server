@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ceki": {
+      "type": "http",
+      "url": "https://api.ceki.me/mcp/agent",
+      "headers": {
+        "X-Agent-Key": "${CEKI_API_KEY:-}"
+      }
+    }
+  }
+}

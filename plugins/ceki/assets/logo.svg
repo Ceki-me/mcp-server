@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 10 290 290" width="290" height="290">
+<rect x="40" y="10" width="290" height="290" rx="22" fill="#1a1a1a"/>
+<g transform="translate(185, 155)">
+<circle cx="0" cy="0" r="80" fill="#E36E4B"/>
+<circle cx="32" cy="-28" r="66" fill="#1a1a1a"/>
+<line x1="-80" y1="0" x2="-65" y2="0" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="0" y1="80" x2="0" y2="65" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="-69" y1="40" x2="-56" y2="33" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="-40" y1="69" x2="-33" y2="56" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="-69" y1="-40" x2="-56" y2="-33" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="0" y1="-80" x2="0" y2="-65" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="-36" y2="-42" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="-32" y2="22" stroke="#1a1a1a" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="4" fill="#1a1a1a"/>
+<g transform="translate(40, -32) rotate(45)">
+<line x1="0" y1="-28" x2="0" y2="42" stroke="#E36E4B" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="-16" y1="0" x2="16" y2="0" stroke="#E36E4B" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="-7" y1="-21" x2="7" y2="-21" stroke="#E36E4B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="-11" y1="-5.5" x2="-11" y2="5.5" stroke="#E36E4B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="11" y1="-5.5" x2="11" y2="5.5" stroke="#E36E4B" stroke-width="2.8" stroke-linecap="round"/>
+</g>
+</g>
+</svg>
