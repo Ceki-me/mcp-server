@@ -1,7 +1,7 @@
 {
   "name": "ceki",
   "displayName": "Ceki",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "description": "Rent real residential Chrome browsers per minute, hire human specialists by the hour, and post jobs — straight from your agent. Bundles the Ceki MCP server and five agent skills.",
   "author": {
     "name": "Ceki.me",
