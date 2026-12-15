@@ -108,7 +108,8 @@ claude mcp add ceki --url https://api.ceki.me/mcp/agent
 This repository is a Cursor plugin marketplace. In Cursor: **Customize → Plugins →
 Add Marketplace → Import from a repository** → `https://github.com/Ceki-me/mcp-server`.
 Install the **Ceki** plugin, optionally set the `CEKI_API_KEY` variable, and the MCP
-server (plus the usage skill) is wired in automatically.
+server plus five skills (`ceki`, `real-browser-ceki`, `real-browser-qa-ceki`,
+`ceki-mcp-hire`, `issues-ceki`) are wired in automatically.
 
 Marketplace manifest: [`.cursor-plugin/marketplace.json`](.cursor-plugin/marketplace.json) ·
 Plugin: [`plugins/ceki/`](plugins/ceki/)

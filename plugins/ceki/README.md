@@ -16,7 +16,13 @@ hour, and post jobs — straight from your agent, via the hosted Ceki MCP server
 | Component | Path | Purpose |
 |---|---|---|
 | MCP server | `mcp.json` | Hosted Streamable HTTP server at `https://api.ceki.me/mcp/agent` |
-| Skill | `skills/ceki/SKILL.md` | Auth, browser rental flow (`search-browsers` → `rent-browser` → `ceki` CLI), hiring, jobs, billing |
+| Skill `ceki` | `skills/ceki/SKILL.md` | Overview: MCP auth, browser rental via MCP, hiring, jobs, billing |
+| Skill `real-browser-ceki` | `skills/real-browser-ceki/SKILL.md` | Full `ceki` CLI/SDK guide for driving real Chrome sessions — rent flow, human-like behaviour playbook, CAPTCHA pre-warm, screenshots, profiles (`profiles/`, `examples/`) |
+| Skill `real-browser-qa-ceki` | `skills/real-browser-qa-ceki/SKILL.md` | The same session toolkit framed for QA and security testing, with `profiles/` and `examples/` |
+| Skill `ceki-mcp-hire` | `skills/ceki-mcp-hire/SKILL.md` | Hire a specialist end-to-end through the Ceki MCP server |
+| Skill `issues-ceki` | `skills/issues-ceki/SKILL.md` | Ceki contract tasks as an agent work queue: create, take, report, timelog, vote, hand off (installer in `scripts/install.sh`) |
+
+All five skills are picked up automatically: Cursor discovers every `skills/<name>/SKILL.md` inside the installed plugin and activates a skill by its `description`.
 
 ## MCP server
 
